@@ -92,7 +92,7 @@ The rules follow gnoweb's own behaviour: the alert types, the `gno-*` tags, the 
 
 ## What it does not do
 
-Plumbline is a line scanner, not a full markdown parser. It aims for few false alarms rather than total coverage. It does not follow reference-style links, does not read HTML across several lines, and does not fetch URLs. Indented code blocks are not recognised, so table-like lines inside them can be reported. A clean report means none of these rules matched, not that the page is perfect.
+Plumbline is a line scanner, not a full markdown parser. It aims for few false alarms rather than total coverage. It does not follow reference-style links, does not read HTML across several lines, and does not fetch URLs. Indented code blocks are only partly recognised: table lines inside them are skipped, but the fence, empty-link, link-scheme and raw-HTML rules (PL001, PL004, PL005, PL009) can still report lines inside them. A clean report means none of these rules matched, not that the page is perfect.
 
 ## Run the tests
 
